@@ -1,327 +1,364 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crafty Home</title>
-    <style>
-        /* Reset & base styles */
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        /* Banner */
-        .banner {
-            background-image: url('https://images.unsplash.com/photo-1581092795363-0b1a972c68e8?auto=format&fit=crop&w=1350&q=80');
-            background-size: cover;
-            background-position: center;
-            height: 60vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
-        }
-        .banner h1 {
-            font-size: 3rem;
-            text-align: center;
-        }
-
-        /* Story Section */
-        .story {
-            padding: 50px 20px;
-            text-align: center;
-            background-color: #fff;
-        }
-        .story h2 {
-            font-size: 2rem;
-            margin-bottom: 20px;
-        }
-        .story p {
-            max-width: 700px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-        }
-
-        /* Categories Section */
-        .categories {
-            padding: 50px 20px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-        }
-        .category-card {
-            background-color: #fff;
-            width: 250px;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-            text-align: center;
-            transition: transform 0.3s;
-        }
-        .category-card:hover {
-            transform: translateY(-5px);
-        }
-        .category-card img {
-            width: 100%;
-            height: 150px;
-            object-fit: cover;
-        }
-        .category-card h3 {
-            padding: 15px;
-            font-size: 1.2rem;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .banner h1 {
-                font-size: 2rem;
-            }
-            .categories {
-                flex-direction: column;
-                align-items: center;
-            }
-        }
-        /* Category gallery styles */
-        .category-gallery {
-            padding: 40px 20px;
-            background: #fff;
-            margin-top: 20px;
-        }
-        .category-gallery h2 {
-            text-align: center;
-            margin-bottom: 20px;
-            font-size: 1.8rem;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .grid img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-    </style>
-</head>
-<body>
-    <!-- Banner -->
-    <section class="banner">
-        <h1>Welcome to Crafty Home</h1>
-    </section>
-
-    <!-- Story Intro -->
-    <section class="story">
-        <h2>Why Crafty Home Exists</h2>
-        <p>
-            At Crafty Home, we believe every living space deserves a personal touch. Our mission is 
-            to inspire creativity, share DIY ideas, and provide curated materials so you can make your 
-            home truly yours.
-        </p>
-    </section>
-
-   <!-- Category Galleries with relevant images -->
-
-<section id="crochet" class="category-gallery">
-    <h2>Crochet</h2>
-    <div class="grid">
-        <img src="https://th.bing.com/th/id/OIP.B9RVOiNO1_dZdVAKM1sFuwHaJQ?w=241&h=213&c=7&r=0&o=7&pid=1.7&rm=3">
-        <img src="https://www.guidepatterns.com/wp-content/uploads/2019/11/Crochet-Flowers.jpg">
-        <img src="https://yourcrochet.com/wp-content/uploads/2025/02/puff-stitch-flowers-NP.jpg">
-    </div>
-</section>
-
-<section id="crafts" class="category-gallery">
-    <h2>DIY Crafts</h2>
-    <div class="grid">
-        <img src="https://tse1.explicit.bing.net/th/id/OIP.HBMu59UAN5fdpdE1r9BCHgHaLF?rs=1&pid=ImgDetMain&o=7&rm=3">      </div>
-</section>
-
-<section id="flowers" class="category-gallery">
-    <h2>Flower Bouquet</h2>
-    <div class="grid">
-        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80" alt="Flowers 1">
-        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=900&q=80" alt="Flowers 2">
-        <img src="https://images.unsplash.com/photo-1523301343968-6f8f3a2f7f50?auto=format&fit=crop&w=900&q=80" alt="Flowers 3">        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca3?auto=format&fit=crop&w=900&q=80" alt="Flowers 4"></sectio
-n></body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Details - Crochet Blanket</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f9f9f9;
-            color: #333;
-        }
-        a { text-decoration: none; color: inherit; }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-            display: flex;
-            gap: 40px;
-            flex-wrap: wrap;
-        }
-
-        /* Images */
-        .images {
-            flex: 1;
-            min-width: 300px;
-        }
-        .main-image {
-            width: 100%;
-            height: 450px;
-            object-fit: cover;
-            border-radius: 8px;
-            margin-bottom: 15px;
-        }
-        .thumbnails {
-            display: flex;
-            gap: 10px;
-        }
-        .thumbnails img {
-            width: 70px;
-            height: 70px;
-            object-fit: cover;
-            border-radius: 5px;
-            cursor: pointer;
-            border: 2px solid transparent;
-            transition: border 0.2s;
-        }
-        .thumbnails img:hover {
-            border: 2px solid #e67e22;
-        }
-
-        /* Product Info */
-        .product-info {
-            flex: 1;
-            min-width: 300px;
-        }
-        .product-info h1 {
-            font-size: 2rem;
-            margin-bottom: 15px;
-        }
-        .product-info p.description {
-            margin-bottom: 20px;
-            font-size: 1.1rem;
-        }
-        .product-info p.price {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #e67e22;
-            margin-bottom: 20px;
-        }
-        .product-info label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-        }
-        .product-info select, 
-        .product-info input[type="text"] {
-            width: 100%;
-            padding: 8px;
-            margin-bottom: 20px;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-        }
-        .product-info button {
-            background-color: #e67e22;
-            color: #fff;
-            border: none;
-            padding: 12px 20px;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1rem;
-        }
-        .product-info button:hover {
-            background-color: #d35400;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .container {
-                flex-direction: column;
-            }
-            .images, .product-info {
-                min-width: 100%;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crafty Home Products</title>
+<style>
+/* General Styling */
+body { font-family: Arial, sans-serif; margin:0; background:#fffaf0; color:#333; }
+header { background:#f7d9c4; padding:15px 30px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;}
+header h1 { margin:0; font-size:36px; color:#5a3e36; }
+nav a { margin:0 10px; text-decoration:none; color:#5a3e36; font-weight:bold; }
+.search-cart { display:flex; align-items:center; margin-top:10px; }
+.search-cart input { padding:5px; border-radius:5px; border:1px solid #ccc; }
+.cart-icon { margin-left:15px; font-size:24px; cursor:pointer; position:relative;}
+.cart-count { position:absolute; top:-8px; right:-8px; background:red; color:white; border-radius:50%; padding:2px 6px; font-size:12px;}
+main { padding:20px 30px; }
+.products { display:flex; flex-wrap:wrap; gap:20px; }
+.product { border:1px solid #ddd; border-radius:10px; padding:15px; width:220px; background:#fff7f0; text-align:center; flex: 1 1 220px;}
+.product img { width:200px; height:200px; object-fit:cover; border-radius:10px; }
+.product select { margin-top:10px; padding:5px; border-radius:5px; }
+button { margin-top:10px; padding:8px 12px; border:none; border-radius:5px; background:#f7a072; color:white; cursor:pointer; }
+button:hover { background:#f48c5a; }
+footer { background-color: #f7d9c4; padding:20px 30px; margin-top:30px; }
+footer a { color:#5a3e36; text-decoration:none; margin-right:15px; }
+h2 { color:#5a3e36; }
+.customization { margin-top:10px; display:flex; flex-direction:column; gap:5px; }
+.page-section { margin-bottom:50px; }
+.tracking input[type="text"] { padding:5px; width:200px; border-radius:5px; border:1px solid #ccc; }
+#cart-section { margin-top:40px; }
+#cart-items li { margin-bottom:8px; }
+#checkout-btn { margin-top:10px; padding:8px 12px; border:none; border-radius:5px; background:#4CAF50; color:white; cursor:pointer; }
+#checkout-btn:hover { background:#45a049; }
+#payment-modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; 
+  background:rgba(0,0,0,0.5); justify-content:center; align-items:center; }
+#payment-modal div { background:#fff; padding:20px; border-radius:10px; width:300px; text-align:center; }
+#payment-modal input { width:100%; margin:5px 0; padding:5px; border-radius:5px; border:1px solid #ccc; }
+#payment-modal button { width:100%; margin-top:5px; }
+</style>
 </head>
 <body>
 
-    <div class="container">
-        <!-- Images Section -->
-        <div class="images">
-            <img id="mainImage" src="https://images.unsplash.com/photo-1593032465171-f94d47027edc?auto=format&fit=crop&w=800&q=80" alt="Crochet Blanket" class="main-image">
-            <div class="thumbnails">
-                <img src="https://images.unsplash.com/photo-1593032465171-f94d47027edc?auto=format&fit=crop&w=800&q=80" alt="Thumbnail 1" onclick="changeImage(this)">
-                <img src="https://images.unsplash.com/photo-1617196033662-8f3f0b8a5d89?auto=format&fit=crop&w=800&q=80" alt="Thumbnail 2" onclick="changeImage(this)">
-                <img src="https://images.unsplash.com/photo-1616628184037-bcf34c156cdf?auto=format&fit=crop&w=800&q=80" alt="Thumbnail 3" onclick="changeImage(this)">
-            </div>
+<!-- Header -->
+<header>
+  <h1>Crafty Home Products</h1>
+  <div class="search-cart">
+    <input type="text" placeholder="Search products..." id="search-input">
+    <span class="cart-icon">&#128722;<span class="cart-count" id="cart-count">0</span></span>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="#terms">Terms</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Home Section -->
+  <section id="home" class="page-section">
+    <h2>Welcome to Crafty Home Products!</h2>
+    <p>Your one-stop shop for handmade crochet items, flower bouquets, and papercrafts. Customize your products to your heart's content!</p>
+    <p>Price range: ₹50 - ₹2000</p>
+    <p>Payments accepted: Credit/Debit Card, UPI, Wallets</p>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="page-section">
+    <h2>Shop Our Products</h2>
+    <div class="products">
+      <!-- Crochet Items -->
+      <div class="product" data-name="Crochet Flowers" data-price="150">
+        <img src="https://th.bing.com/th/id/OIP.sqBPbjlpKt75dypJPVdasgHaJQ?w=185&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Crochet Flowers">
+        <h3>Crochet Flowers</h3>
+        <div class="customization">
+          <label>Color: <select><option>Red</option><option>Blue</option><option>Yellow</option></select></label>
+          <label>Material: <select><option>Cotton</option><option>Wool</option></select></label>
         </div>
-
-        <!-- Product Info Section -->
-        <div class="product-info">
-            <h1>Crochet Blanket</h1>
-            <p class="description">
-                Handcrafted crochet blanket made with premium yarn. Perfect for cozying up your living space or gifting to a loved one. Each blanket is unique and carefully made with attention to detail.
-            </p>
-            <p class="price">₹2,500</p>
-
-            <!-- Customization -->
-            <label for="color">Choose Color</label>
-            <select id="color">
-                <option>Blue</option>
-                <option>Pink</option>
-                <option>Beige</option>
-                <option>Multicolor</option>
-            </select>
-
-            <label for="size">Choose Size</label>
-            <select id="size">
-                <option>Small (3x3 ft)</option>
-                <option>Medium (5x5 ft)</option>
-                <option>Large (7x7 ft)</option>
-            </select>
-
-            <label for="message">Personalized Message (Optional)</label>
-            <input type="text" id="message" placeholder="Add a note or name">
-
-            <button>Add to Cart</button>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <div class="product" data-name="Crochet Blankets" data-price="800">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.TriwQStBfnTa-I7OYN50EgHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Crochet Blankets">
+        <h3>Crochet Blankets</h3>
+        <div class="customization">
+          <label>Color: <select><option>Pink</option><option>Green</option><option>Beige</option></select></label>
+          <label>Size: <select><option>Small</option><option>Medium</option><option>Large</option></select></label>
         </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <div class="product" data-name="Crochet Bags" data-price="600">
+        <img src="https://i.pinimg.com/originals/8e/2c/40/8e2c406782a67e3bae280db565334aa2.jpg" alt="Crochet Bags">
+        <h3>Crochet Bags</h3>
+        <div class="customization">
+          <label>Color: <select><option>Brown</option><option>White</option></select></label>
+          <label>Material: <select><option>Cotton</option><option>Wool</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <!-- Flower Bouquets -->
+      <div class="product" data-name="Rose Bouquet" data-price="500">
+        <img src="https://www.homelandflorists.co.uk/app/uploads/2021/11/12-Luxury-Red-Naomi-Roses-m-scaled.jpg" alt="Rose Bouquet">
+        <h3>Rose Bouquet</h3>
+        <div class="customization">
+          <label>Quantity: <select><option>1</option><option>2</option><option>3</option></select></label>
+          <label>Color Theme: <select><option>Red</option><option>Pink</option><option>White</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <div class="product" data-name="Sunflower Bouquet" data-price="450">
+        <img src="https://cdn1.igp.com/f_auto,q_auto,t_pnopt10prodlp/products/p-radiant-sunflower-teacher-s-day-bouquet-423555-m.jpg" alt="Sunflower Bouquet">
+        <h3>Sunflower Bouquet</h3>
+        <div class="customization">
+          <label>Quantity: <select><option>1</option><option>2</option></select></label>
+          <label>Size: <select><option>Small</option><option>Large</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <div class="product" data-name="Lilly Bouquet" data-price="550">
+        <img src="https://www.jennyburtt.co.nz/wp-content/uploads/2018/06/White-Lily-Bouquet.jpg" alt="Lilly Bouquet">
+        <h3>Lilly Bouquet</h3>
+        <div class="customization">
+          <label>Quantity: <select><option>1</option><option>2</option></select></label>
+          <label>Color: <select><option>White</option><option>Purple</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <!-- Papercrafts -->
+      <div class="product" data-name="Papercraft Flowers" data-price="100">
+        <img src="https://i.pinimg.com/originals/44/8a/04/448a040f86b6c2cfbea65d1d144229f0.jpg" alt="Papercraft Flowers">
+        <h3>Papercraft Flowers</h3>
+        <div class="customization">
+          <label>Color: <select><option>Red</option><option>Yellow</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
+      <div class="product" data-name="Papercraft Dolls" data-price="200">
+        <img src="https://cdn.fcglcdn.com/brainbees/images/products/583x720/17985627a.webp" alt="Papercraft Dolls">
+        <h3>Papercraft Dolls</h3>
+        <div class="customization">
+          <label>Size: <select><option>Small</option><option>Medium</option></select></label>
+          <label>Material: <select><option>Paper</option><option>Cardboard</option></select></label>
+        </div>
+        <button onclick="addToCart(this)">Add to Cart</button>
+        <button onclick="buyNow(this)">Buy Now</button>
+      </div>
     </div>
+  </section>
 
-    <script>
-        function changeImage(element) {
-            const mainImage = document.getElementById('mainImage');
-            mainImage.src = element.src;
-        }
-    </script>
+  <!-- Cart Section -->
+  <section id="cart-section" class="page-section">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: ₹<span id="cart-total">0</span></p>
+    <button id="checkout-btn">Checkout</button>
+  </section>
+
+  <!-- Product Tracking -->
+  <section id="tracking" class="page-section">
+    <h2>Track Your Order</h2>
+    <div class="tracking">
+      <input type="text" placeholder="Enter Order ID">
+      <button>Track</button>
+      <p id="tracking-status">Status will appear here after tracking.</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="page-section">
+    <h2>Our Story</h2>
+    <p>Crafty Home Products brings handmade charm into everyday life. We specialize in crochet items, flower bouquets, and papercrafts, all customizable to make every gift unique.</p>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="page-section">
+    <h2>Frequently Asked Questions</h2>
+    <ul>
+      <li>How long does delivery take? <br> 3-7 business days.</li>
+      <li>Can I customize my order? <br> Yes, choose color, size, and materials per product.</li>
+      <li>Which payment methods are accepted? <br> Credit/Debit Card, UPI, Wallets.</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="page-section">
+    <h2>Contact Us</h2>
+    <p>Email: support@craftyhomeproducts.com</p>
+    <p>Phone: +91-1234567890</p>
+    <p>Address: 123 Handmade Street, Craft City, India</p>
+  </section>
+
+  <!-- Terms Section -->
+  <section id="terms" class="page-section">
+    <h2>Terms & Policies</h2>
+    <p>All products are handmade and may have slight variations. Refunds are processed within 7 days of order delivery.</p>
+  </section>
+
+</main>
+
+<!-- Payment Modal -->
+<div id="payment-modal">
+  <div>
+    <h3>Payment</h3>
+    <p>Total: ₹<span id="modal-total">0</span></p>
+    <input type="text" id="payment-name" placeholder="Name on Card">
+    <input type="text" id="payment-card" placeholder="Card Number">
+    <input type="text" id="payment-cvv" placeholder="CVV">
+    <button id="pay-btn">Pay Now</button>
+    <button id="cancel-payment" style="background:red;">Cancel</button>
+    <p id="payment-status" style="color:green;"></p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Crafty Home Products</p>
+  <a href="#home">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="https://www.facebook.com" target="_blank">Facebook</a>
+  <a href="https://www.instagram.com" target="_blank">Instagram</a>
+  <a href="https://www.twitter.com" target="_blank">Twitter</a>
+</footer>
+
+<script>
+// Cart functionality
+let cart = [];
+
+function addToCart(button){
+  const productDiv = button.parentElement;
+  const name = productDiv.dataset.name || productDiv.querySelector('h3').textContent;
+  const price = parseInt(productDiv.dataset.price) || 100;
+
+  const selects = productDiv.querySelectorAll('select');
+  let options = {};
+  selects.forEach(sel => {
+    const label = sel.previousSibling.textContent.replace(":", "").trim();
+    options[label] = sel.value;
+  });
+
+  cart.push({name, price, options});
+  updateCartUI();
+}
+
+function updateCartUI(){
+  const cartItems = document.getElementById('cart-items');
+  cartItems.innerHTML = '';
+  let total = 0;
+
+  cart.forEach((item,index)=>{
+    total += item.price;
+    const li = document.createElement('li');
+    li.textContent = `${item.name} - ₹${item.price} - Options: ${JSON.stringify(item.options)}`;
+
+    const removeBtn = document.createElement('button');
+    removeBtn.textContent="Remove";
+    removeBtn.style.marginLeft="10px";
+    removeBtn.onclick=()=>{cart.splice(index,1); updateCartUI();};
+
+    li.appendChild(removeBtn);
+    cartItems.appendChild(li);
+  });
+
+  document.getElementById('cart-total').textContent = total;
+  document.getElementById('cart-count').textContent = cart.length;
+}
+
+// Buy Now functionality
+function buyNow(button) {
+  const productDiv = button.parentElement;
+  const name = productDiv.dataset.name || productDiv.querySelector('h3').textContent;
+  const price = parseInt(productDiv.dataset.price) || 100;
+
+  const selects = productDiv.querySelectorAll('select');
+  let options = {};
+  selects.forEach(sel => {
+    const label = sel.previousSibling.textContent.replace(":", "").trim();
+    options[label] = sel.value;
+  });
+
+  alert(`You are buying: ${name}\nPrice: ₹${price}\nOptions: ${JSON.stringify(options)}\nProceeding to checkout...`);
+}
+
+// Search functionality
+const searchInput = document.getElementById('search-input');
+searchInput.addEventListener('input', function() {
+  const query = this.value.toLowerCase();
+  const products = document.querySelectorAll('.product');
+  products.forEach(product => {
+    const name = product.dataset.name.toLowerCase();
+    product.style.display = name.includes(query) ? 'block' : 'none';
+  });
+});
+
+// Order tracking simulation
+document.querySelector('#tracking button').onclick = () => {
+  const orderID = document.querySelector('#tracking input').value;
+  document.getElementById('tracking-status').textContent = 
+    orderID ? `Order ${orderID} is being processed.` : 'Please enter a valid Order ID.';
+};
+
+// Payment modal
+document.getElementById('checkout-btn').onclick = () => {
+  if(cart.length === 0){
+    alert("Your cart is empty!");
+    return;
+  }
+  document.getElementById('payment-modal').style.display = 'flex';
+  document.getElementById('modal-total').textContent = document.getElementById('cart-total').textContent;
+};
+
+document.getElementById('cancel-payment').onclick = () => {
+  document.getElementById('payment-modal').style.display = 'none';
+  document.getElementById('payment-status').textContent = '';
+};
+
+document.getElementById('pay-btn').onclick = () => {
+  const name = document.getElementById('payment-name').value.trim();
+  const card = document.getElementById('payment-card').value.trim();
+  const cvv = document.getElementById('payment-cvv').value.trim();
+  
+  if(!name || !card || !cvv){
+    document.getElementById('payment-status').textContent = "Please fill all fields!";
+    document.getElementById('payment-status').style.color = "red";
+    return;
+  }
+  if(card.length !== 16 || isNaN(card)){
+    document.getElementById('payment-status').textContent = "Invalid card number!";
+    document.getElementById('payment-status').style.color = "red";
+    return;
+  }
+  if(cvv.length !== 3 || isNaN(cvv)){
+    document.getElementById('payment-status').textContent = "Invalid CVV!";
+    document.getElementById('payment-status').style.color = "red";
+    return;
+  }
+
+  document.getElementById('payment-status').textContent = "Payment Successful! Thank you for your purchase.";
+  document.getElementById('payment-status').style.color = "green";
+  
+  cart = [];
+  updateCartUI();
+
+  setTimeout(() => {
+    document.getElementById('payment-modal').style.display = 'none';
+    document.getElementById('payment-name').value = '';
+    document.getElementById('payment-card').value = '';
+    document.getElementById('payment-cvv').value = '';
+    document.getElementById('payment-status').textContent = '';
+  }, 2000);
+};
+</script>
 
 </body>
 </html>
